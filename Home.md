@@ -19,7 +19,7 @@
 * [변경기록][changelog]
 
 [repository]: https://github.com/jeongjoohong/project
-[license]: https://github.com/jeongjoohong/project/blob/master/LICENSE.md
+[license]: https://github.com/jeongjoohong/project/blob/master/LICENSE
 [issues]: https://github.com/jeongjoohong/project/issues
 [issues-new]: https://github.com/jeongjoohong/project/issues/new
 [changelog]: https://github.com/jeongjoohong/project/wiki/ChangeLog
