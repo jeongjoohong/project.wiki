@@ -8,7 +8,7 @@
 
 * [기술 블로그][blog]
 
-[blog]: https://jeongjoohong.github.io/blog
+[blog]: https://jeongjoohong.github.io/project/
 
 ## 프로젝트 기여하기
 
