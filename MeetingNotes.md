@@ -9,10 +9,8 @@
 
 ## 목록
 
-* [2017년 3월 10일][2017_0310]
-
-[2017_0310]: https://github.com/jeongjoohong/project/wiki/2017_0310
+* [[2017년 3월 10일|2017_0310]]
 
 ***
 
-[양식](https://github.com/jeongjoohong/project/wiki/Template)
+[[양식|Template]]
